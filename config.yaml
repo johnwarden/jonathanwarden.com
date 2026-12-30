@@ -164,6 +164,11 @@ enableInlineShortcodes: true
 
 navigateToChanged: true
 
+# Image processing of bundled charts (including a multi-MB GIF from the
+# social-protocols submodule) can exceed Hugo's 30s template timeout on a
+# cold cache. Production Pages deploys use this config.
+timeout: 5m
+
 related:
     includeNewer: true
     threshold: 60
@@ -219,3 +224,7 @@ module:
     target: content/social-protocols/multidimensional-community-notes
   - source: syndication-sources/social-protocols/content/articles/quadratic-funding-is-not-optimal
     target: content/social-protocols/quadratic-funding-is-not-optimal
+  - source: syndication-sources/social-protocols/content/articles/the-agent-mediated-society
+    target: content/social-protocols/the-agent-mediated-society
+  - source: syndication-sources/social-protocols/content/articles/agent-to-agent-messaging-tools
+    target: content/social-protocols/agent-to-agent-messaging-tools
