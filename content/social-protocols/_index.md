@@ -3,10 +3,18 @@ title: Social Protocols
 weight: 1
 icon: social
 description: Essays on the design of social protocols for improving public discourse
-# Essay is Hugo-mounted from syndication-sources; cascade attaches aliases to that page.
+# Essays are Hugo-mounted from syndication-sources; cascade attaches per-post metadata.
 cascade:
   - aliases:
       - /why-quadratic-funding-is-not-optimal/
     target:
       path: /social-protocols/quadratic-funding-is-not-optimal
+  - sitemap:
+      disable: true
+    target:
+      path: /social-protocols/the-agent-mediated-society
+  - sitemap:
+      disable: true
+    target:
+      path: /social-protocols/agent-to-agent-messaging-tools
 ---
