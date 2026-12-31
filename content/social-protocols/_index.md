@@ -11,10 +11,12 @@ cascade:
       path: /social-protocols/quadratic-funding-is-not-optimal
   - sitemap:
       disable: true
+    weight: -2
     target:
       path: /social-protocols/the-agent-mediated-society
   - sitemap:
       disable: true
+    weight: -1
     target:
       path: /social-protocols/agent-to-agent-messaging-tools
 ---
