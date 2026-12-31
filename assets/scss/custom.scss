@@ -144,6 +144,28 @@ $compact-measure: 960px;
    max-width:100%;
  }
 
+/* Syndicated agent-to-agent comparison grid. Stack already borders
+   tables and wraps them in overflow-x, but width:100% still wraps
+   8-column grids mid-word (AgentC/onnect) and clips the last headers.
+   Lithium needed this from scratch; here we only keep columns readable. */
+.article-content:has(#feature-grid) {
+    table {
+        width: max-content;
+        min-width: 100%;
+        font-size: 0.82em;
+        line-height: 1.4;
+    }
+
+    thead th {
+        white-space: nowrap;
+        background: var(--tr-even-background-color);
+    }
+
+    td:first-child {
+        white-space: nowrap;
+    }
+}
+
 /* About page Contact: inline SVGs default to baseline alignment and sit high */
 .article-content ol.social-menu {
     li > a {
